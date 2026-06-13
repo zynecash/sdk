@@ -78,7 +78,7 @@ Join the growing ZyneCash community and support the movement toward privacy-firs
 ### Connect
 
 - 🌐 Website: https://zinc.cash/
-- 🐦 X (Twitter): https://x.com/zyne_cash
+- 🐦 X (Twitter): https://x.com/ZyneDotCash
 
 ---
 
