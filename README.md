@@ -8,7 +8,7 @@ ZyneCash is a community-driven initiative inspired by the principles of financia
 
 ## 🌐 Official Links
 
-- X (Twitter): https://x.com/zyne_cash
+- X (Twitter): https://x.com/ZyneDotCash
 - Website: https://zinc.cash/
 
 ---
